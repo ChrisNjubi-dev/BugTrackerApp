@@ -46,4 +46,4 @@ fun GreetingPreview() {
     }
 }
 
-// Hotfix branch for application startup issue
+// Added initial Room database implementation
