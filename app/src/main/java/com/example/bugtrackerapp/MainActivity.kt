@@ -47,3 +47,4 @@ fun GreetingPreview() {
 }
 
 // Feature branch for Room database implementation
+// Retrofit synchronization feature branch
